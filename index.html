@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Каталог клипов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <div>
+      <h1>Каталог клипов</h1>
+      <p>Минималистичный каталог для аниме и фильмов</p>
+    </div>
+
+    <div class="search-box">
+      <input type="text" id="search" placeholder="Поиск...">
+      <button onclick="resetSearch()">Сбросить</button>
+    </div>
+  </header>
+
+  <div class="layout">
+
+    <aside class="sidebar">
+      <h3>Теги</h3>
+      <div id="tags"></div>
+    </aside>
+
+    <main>
+      <p id="count"></p>
+      <div id="grid"></div>
+    </main>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
